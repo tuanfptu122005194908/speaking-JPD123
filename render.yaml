@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: speaking-jpd123
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm run preview
+    staticPublishPath: ./dist
+    nodeVersion: 18
+    envVars:
+      - key: NODE_ENV
+        value: production
