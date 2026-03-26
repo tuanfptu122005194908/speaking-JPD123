@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 240 20% 97%;
+    --foreground: 240 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 20% 15%;
+
+    --primary: 340 75% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 40% 93%;
+    --secondary-foreground: 270 30% 25%;
+
+    --muted: 240 20% 94%;
+    --muted-foreground: 240 10% 45%;
+
+    --accent: 200 60% 90%;
+    --accent-foreground: 200 40% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 15% 88%;
+    --input: 240 15% 88%;
+    --ring: 340 75% 58%;
+
+    --radius: 1rem;
+
+    --sakura-light: 340 100% 96%;
+    --sakura-medium: 340 70% 75%;
+    --sakura-deep: 340 65% 50%;
+    --sakura-petal: 350 85% 93%;
+
+    --lavender: 270 50% 70%;
+    --lavender-light: 270 60% 92%;
+    --ocean: 200 70% 55%;
+    --ocean-light: 200 60% 90%;
+    --mint: 160 50% 75%;
+    --mint-light: 160 50% 92%;
+    --peach: 20 80% 80%;
+    --peach-light: 20 80% 93%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(340 75% 58%), hsl(270 50% 65%), hsl(200 70% 55%));
+    --gradient-card: linear-gradient(145deg, hsla(0, 0%, 100%, 0.85), hsla(270, 60%, 98%, 0.7));
+    --gradient-hero: linear-gradient(135deg, hsl(340 80% 92%), hsl(270 50% 90%), hsl(200 60% 90%));
+
+    --sidebar-background: 240 20% 97%;
+    --sidebar-foreground: 240 20% 15%;
+    --sidebar-primary: 340 75% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 40% 93%;
+    --sidebar-accent-foreground: 270 30% 20%;
+    --sidebar-border: 240 15% 88%;
+    --sidebar-ring: 340 75% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Quicksand', 'Noto Sans JP', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: hsla(0, 0%, 100%, 0.65);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid hsla(0, 0%, 100%, 0.4);
+  }
+
+  .glass-strong {
+    background: hsla(0, 0%, 100%, 0.8);
+    backdrop-filter: blur(20px) saturate(200%);
+    -webkit-backdrop-filter: blur(20px) saturate(200%);
+    border: 1px solid hsla(0, 0%, 100%, 0.5);
+  }
+
+  .gradient-bg {
+    background: linear-gradient(135deg, hsl(340 80% 95%), hsl(270 40% 94%), hsl(200 50% 93%), hsl(160 40% 94%));
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(340 75% 55%), hsl(270 50% 60%), hsl(200 60% 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-border {
+    border-image: linear-gradient(135deg, hsl(340 75% 70%), hsl(270 50% 70%), hsl(200 60% 60%)) 1;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
